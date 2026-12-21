@@ -28,5 +28,5 @@ jobs:
       - name: Trigger Coolify deployment
         run: |
           curl --fail --silent --show-error \
-            --request GET "${{ secrets.COOLIFY_WEBHOOK }}" \
+            --request POST "${{ secrets.COOLIFY_WEBHOOK }}" \
             --header "Authorization: Bearer ${{ secrets.COOLIFY_TOKEN }}"
