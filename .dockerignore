@@ -1,0 +1,12 @@
+.git
+.github
+.astro
+.claude
+.vscode
+.env*
+dist
+drafts
+node_modules
+plans
+Dockerfile
+.dockerignore

@@ -62,7 +62,7 @@ npm run format     # prettier
 
 - Push to `main` → GitHub Actions runs `astro check` + `astro build` → on success triggers the
   Coolify deploy webhook (secrets `COOLIFY_WEBHOOK`, `COOLIFY_TOKEN`). Coolify builds on-server
-  (nixpacks, static, publish dir `/dist`) and serves at https://jaspnerd.dev behind Traefik + Let's Encrypt.
+  (multi-stage `Dockerfile`, served by nginx with `nginx.conf`) and serves at https://jaspnerd.dev behind Traefik + Let's Encrypt.
 
 ## Documentation
 
